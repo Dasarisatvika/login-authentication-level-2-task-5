@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkAuth()">
+
+<h2>Welcome to Secured Page</h2>
+<p>You are successfully logged in.</p>
+
+<button onclick="logout()">Logout</button>
+
+<script src="auth.js"></script>
+</body>
+</html>
+
+
+<body onload="checkAuth()" class="dashboard">
+  <div class="container">
+    <h2>Welcome to Secured Page</h2>
+    <p>You are successfully logged in.</p>
+
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
